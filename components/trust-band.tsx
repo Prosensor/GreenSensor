@@ -10,15 +10,15 @@ const LOGOS = [
   { name: "Agriculteurs Composteurs de France", src: "/logos/agriculteurs-composteurs-de-france.svg", width: 394, height: 167, className: "h-14" },
   { name: "Cler Verts", src: "/logos/cler-verts.png", width: 143, height: 212, className: "h-16" },
   { name: "Compost du Gâtinais", src: "/logos/compost-du-gatinais.png", width: 704, height: 229, className: "h-14" },
-  { name: "Normandie Terre d'Énergies", src: "/logos/normandie-terre-denergies.png", width: 158, height: 165, className: "h-20" },
-  { name: "Compomar", src: "/logos/compomar.png", width: 167, height: 103, className: "h-14" },
+  { name: "ADFE", src: "/logos/adfe.png", width: 240, height: 240, className: "h-28" },
+  { name: "Dortan Compost", src: "/logos/dortan_compost_logo.jpg", width: 200, height: 200, className: "h-28 mix-blend-multiply" },
 ] as const
 
 /** Deux exemplaires par moitié : une moitié couvre un écran large, et la boucle (-50 %) reste sans saut. */
 const HALF = 3
 
 /**
- * « Ils nous ont fait confiance » : les logos défilent sous le hero. Le survol arrête le
+ * « Ils nous font confiance » : les logos défilent sous le hero. Le survol arrête le
  * défilement ; avec « mouvement réduit » ils restent fixes, sur plusieurs lignes.
  * Seul le premier exemplaire de chaque logo est lu par les lecteurs d'écran.
  */

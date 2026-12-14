@@ -46,3 +46,9 @@ next-env.d.ts
 /config-sonde/
 /rapport-phase-fermentation.pdf
 skills-lock.json
+/diag-passerelle/
+# secrets de passerelle LoRaWAN (cles CUPS / LNS)
+*.key
+# captures de la console : noms de clients visibles
+/screen-ttn/
+*.zip

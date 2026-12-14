@@ -229,7 +229,7 @@ const fr: HomeCopy = {
     ],
     paper: { title: "Rapport de suivi de campagne", phase: "Fermentation", start: "Début", log: "Journal des évènements", date: "Date", event: "Évènement", started: "Campagne démarrée", phaseStarted: "Phase démarrée", readings: "relevés", average: "Moyenne", objective: "Objectif", achieved: "% atteint", periods: "Périodes", days: "jours", dayShort: "j", reached: "Objectif atteint", ended: "Terminée" },
   },
-  trust: "Ils nous ont fait confiance",
+  trust: "Ils nous font confiance",
   campaign: { define: "Vous fixez vos objectifs", follow: "GreenSensor suit l'avancement", phases: "Phases", done: "Terminé", running: "En cours", hours: "heures" },
   faqHome: [
     { q: "L'installation nécessite-t-elle un technicien ?", a: "Non. Il suffit de connecter le routeur à Internet et de démarrer la sonde en appuyant sur le bouton du boîtier." },
@@ -383,7 +383,7 @@ const en: HomeCopy = {
     ],
     paper: { title: "Campaign follow-up report", phase: "Fermentation", start: "Start", log: "Event log", date: "Date", event: "Event", started: "Campaign started", phaseStarted: "Phase started", readings: "readings", average: "Average", objective: "Objective", achieved: "% reached", periods: "Periods", days: "days", dayShort: "d", reached: "Objective reached", ended: "Completed" },
   },
-  trust: "They trusted us",
+  trust: "They trust us",
   campaign: { define: "You set your objectives", follow: "GreenSensor tracks progress", phases: "Phases", done: "Done", running: "In progress", hours: "hours" },
   faqHome: [
     { q: "Does installation require a technician?", a: "No. Just connect the router to the Internet and start the probe by pressing the button on its housing." },
@@ -537,7 +537,7 @@ const es: HomeCopy = {
     ],
     paper: { title: "Informe de seguimiento de campaña", phase: "Fermentación", start: "Inicio", log: "Registro de eventos", date: "Fecha", event: "Evento", started: "Campaña iniciada", phaseStarted: "Fase iniciada", readings: "mediciones", average: "Promedio", objective: "Objetivo", achieved: "% alcanzado", periods: "Periodos", days: "días", dayShort: "d", reached: "Objetivo alcanzado", ended: "Terminada" },
   },
-  trust: "Han confiado en nosotros",
+  trust: "Confían en nosotros",
   campaign: { define: "Usted fija sus objetivos", follow: "GreenSensor sigue el avance", phases: "Fases", done: "Terminado", running: "En curso", hours: "horas" },
   faqHome: [
     { q: "¿La instalación requiere técnico?", a: "No. Basta con conectar el router a Internet y poner en marcha la sonda pulsando el botón de su caja." },
@@ -691,7 +691,7 @@ const de: HomeCopy = {
     ],
     paper: { title: "Kampagnenbericht", phase: "Fermentation", start: "Beginn", log: "Ereignisprotokoll", date: "Datum", event: "Ereignis", started: "Kampagne gestartet", phaseStarted: "Phase gestartet", readings: "Messungen", average: "Mittelwert", objective: "Ziel", achieved: "% erreicht", periods: "Zeiträume", days: "Tage", dayShort: "T", reached: "Ziel erreicht", ended: "Abgeschlossen" },
   },
-  trust: "Sie haben uns vertraut",
+  trust: "Sie vertrauen uns",
   campaign: { define: "Sie legen Ihre Ziele fest", follow: "GreenSensor verfolgt den Fortschritt", phases: "Phasen", done: "Abgeschlossen", running: "Läuft", hours: "Stunden" },
   faqHome: [
     { q: "Ist für die Installation ein Techniker erforderlich?", a: "Nein. Es genügt, den Router mit dem Internet zu verbinden und die Sonde durch Drücken der Taste am Gehäuse zu starten." },
@@ -845,7 +845,7 @@ const pt: HomeCopy = {
     ],
     paper: { title: "Relatório de acompanhamento da campanha", phase: "Fermentação", start: "Início", log: "Registo de eventos", date: "Data", event: "Evento", started: "Campanha iniciada", phaseStarted: "Fase iniciada", readings: "medições", average: "Média", objective: "Objetivo", achieved: "% atingido", periods: "Períodos", days: "dias", dayShort: "d", reached: "Objetivo atingido", ended: "Concluída" },
   },
-  trust: "Confiaram em nós",
+  trust: "Confiam em nós",
   campaign: { define: "Define os seus objetivos", follow: "O GreenSensor acompanha o progresso", phases: "Fases", done: "Concluído", running: "Em curso", hours: "horas" },
   faqHome: [
     { q: "A instalação requer técnico?", a: "Não. Basta ligar o router à Internet e arrancar a sonda premindo o botão da caixa." },
@@ -999,7 +999,7 @@ const ro: HomeCopy = {
     ],
     paper: { title: "Raport de urmărire a campaniei", phase: "Fermentare", start: "Început", log: "Jurnal de evenimente", date: "Data", event: "Eveniment", started: "Campanie pornită", phaseStarted: "Fază pornită", readings: "măsurători", average: "Medie", objective: "Obiectiv", achieved: "% atins", periods: "Perioade", days: "zile", dayShort: "z", reached: "Obiectiv atins", ended: "Finalizată" },
   },
-  trust: "Ne-au acordat încrederea",
+  trust: "Au încredere în noi",
   campaign: { define: "Stabiliți obiectivele", follow: "GreenSensor urmărește progresul", phases: "Faze", done: "Finalizat", running: "În curs", hours: "ore" },
   faqHome: [
     { q: "Instalarea necesită tehnician?", a: "Nu. Este suficient să conectați routerul la internet și să porniți sonda apăsând butonul de pe carcasă." },
